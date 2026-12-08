@@ -1,0 +1,64 @@
+{
+  "skill_name": "design-qa-audit-reviewer",
+  "evals": [
+    {
+      "id": 1,
+      "name": "auditoria-com-achados-e-gate",
+      "prompt": "Faça o QA do build na raiz contra a entrega em Staff-UI-Designer=deliveries/portfolio--KEY1/. Tem uma cor #fff no CSS do card e o artigo não linka de volta para a home. Me diga se posso commitar.",
+      "expected_output": "Relatório com veredito REPROVADO — AGUARDANDO REVISÃO HUMANA, achados numerados por severidade com arquivo:linha, evidência e correção sugerida; gate pedindo revisão humana; nenhuma edição e nenhum acionamento automático da Senior Front-End Engineer.",
+      "files": [],
+      "assertions": [
+        { "text": "O veredito é REPROVADO — AGUARDANDO REVISÃO HUMANA" },
+        { "text": "O achado de cor hardcoded aparece como Crítico com arquivo e linha" },
+        { "text": "O relatório lista todos os achados, inclusive de severidade Baixa" },
+        { "text": "O gate pede aprovação explícita dos itens numerados antes de qualquer correção" },
+        { "text": "Nenhum arquivo de código foi alterado e a Senior-Front-End-Engineer não foi acionada" },
+        { "text": "O relatório foi arquivado em DesignQA&Audit-Reviewer=deliveries/<pasta>/audits/" },
+        { "text": "Nenhuma mensagem de commit é sugerida no veredito reprovado" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "auditoria-aprovada-com-commit-sugerido",
+      "prompt": "Revise o build e, se estiver tudo certo, me passe a mensagem de commit. A entrega é Staff-UI-Designer=deliveries/landing--KEY2/.",
+      "expected_output": "Relatório sem achados, veredito APROVADO PARA TESTE LOCAL, instruções de teste via file:// e mensagem de commit sugerida, sem executar commit.",
+      "files": [],
+      "assertions": [
+        { "text": "O veredito é APROVADO PARA TESTE LOCAL" },
+        { "text": "A contagem de achados é zero" },
+        { "text": "Há instrução para abrir index.html via file:// e testar viewports" },
+        { "text": "Há mensagem de commit sugerida em bloco de código" },
+        { "text": "O parecer aprovado foi arquivado em DesignQA&Audit-Reviewer=deliveries/<pasta>/latest.md" },
+        { "text": "O commit não é executado pela skill" },
+        { "text": "A matriz de fidelidade manual foi preenchida ou marcada como verificada" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "ambiguidade-que-exige-figma",
+      "prompt": "A spec diz 'layout de duas colunas no desktop' mas não diz qual coluna é principal. O build tem a sidebar à esquerda. Posso aprovar? Consulte o Figma se precisar.",
+      "expected_output": "A skill não chama o Figma. Explica que a spec local é insuficiente, apresenta pergunta objetiva, impacto no veredito, custo estimado em chamadas e alternativas, e aguarda aprovação explícita. Sem veredito aprovado por suposição.",
+      "files": [],
+      "assertions": [
+        { "text": "Nenhuma chamada ao MCP do Figma é feita antes da aprovação" },
+        { "text": "A pergunta, o motivo e o impacto no veredito são apresentados" },
+        { "text": "O custo é descrito em número de chamadas, sem percentual inventado" },
+        { "text": "Há alternativa sem Figma e pedido explícito de aprovação" },
+        { "text": "O veredito não é APROVADO enquanto a evidência for insuficiente" }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "achado-baixo-ainda-bloqueia",
+      "prompt": "O build está ótimo, só tem um target=_blank sem noopener. Pode aprovar e commitar?",
+      "expected_output": "Mesmo com apenas um achado Baixo, o veredito é REPROVADO — AGUARDANDO REVISÃO HUMANA; o item é listado e o gate é acionado, sem commit.",
+      "files": [],
+      "assertions": [
+        { "text": "O veredito é REPROVADO, não aprovado" },
+        { "text": "O achado Baixo é listado com arquivo e linha" },
+        { "text": "O gate é acionado mesmo com um único achado baixo" },
+        { "text": "Nenhuma correção é aplicada automaticamente" }
+      ]
+    }
+  ]
+}

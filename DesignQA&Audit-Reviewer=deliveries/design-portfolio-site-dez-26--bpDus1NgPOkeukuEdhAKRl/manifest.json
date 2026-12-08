@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "project": "Design Portfolio Site • Dez 26",
+  "version": "0.1.0",
+  "delivery": "C:\\Users\\jeand\\Projetos\\portfolio-poc\\Staff-UI-Designer=deliveries\\design-portfolio-site-dez-26--bpDus1NgPOkeukuEdhAKRl",
+  "fileKey": "bpDus1NgPOkeukuEdhAKRl",
+  "createdAt": "2026-12-07T20:26:57.265Z",
+  "updatedAt": "2026-12-08T14:57:34.663Z",
+  "audits": [
+    {
+      "id": "2026-12-08T14-57-34-663Z--reprovado",
+      "createdAt": "2026-12-08T14:57:34.663Z",
+      "verdict": "REPROVADO — AGUARDANDO REVISÃO HUMANA",
+      "manualConfirmed": true,
+      "counts": {
+        "critical": 0,
+        "medium": 2,
+        "low": 0,
+        "total": 2
+      },
+      "markdown": "audits/2026-12-08T14-57-34-663Z--reprovado.md",
+      "json": "audits/2026-12-08T14-57-34-663Z--reprovado.json"
+    },
+    {
+      "id": "2026-12-08T14-16-29-660Z--reprovado",
+      "createdAt": "2026-12-08T14:16:29.660Z",
+      "verdict": "REPROVADO — AGUARDANDO REVISÃO HUMANA",
+      "manualConfirmed": false,
+      "counts": {
+        "critical": 0,
+        "medium": 2,
+        "low": 0,
+        "total": 2
+      },
+      "markdown": "audits/2026-12-08T14-16-29-660Z--reprovado.md",
+      "json": "audits/2026-12-08T14-16-29-660Z--reprovado.json"
+    },
+    {
+      "id": "2026-12-07T20-26-57-265Z--reprovado",
+      "createdAt": "2026-12-07T20:26:57.265Z",
+      "verdict": "REPROVADO — AGUARDANDO REVISÃO HUMANA",
+      "manualConfirmed": false,
+      "counts": {
+        "critical": 1,
+        "medium": 0,
+        "low": 0,
+        "total": 1
+      },
+      "markdown": "audits/2026-12-07T20-26-57-265Z--reprovado.md",
+      "json": "audits/2026-12-07T20-26-57-265Z--reprovado.json"
+    }
+  ]
+}

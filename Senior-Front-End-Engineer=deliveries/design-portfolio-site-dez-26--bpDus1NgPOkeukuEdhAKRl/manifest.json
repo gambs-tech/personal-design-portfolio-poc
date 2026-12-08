@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "project": "Design Portfolio Site • Dez 26",
+  "version": "0.1.0",
+  "delivery": "C:\\Users\\jeand\\Projetos\\portfolio-poc\\Staff-UI-Designer=deliveries\\design-portfolio-site-dez-26--bpDus1NgPOkeukuEdhAKRl",
+  "fileKey": "bpDus1NgPOkeukuEdhAKRl",
+  "createdAt": "2026-12-07T17:59:46.114Z",
+  "updatedAt": "2026-12-08T14:12:13.320Z",
+  "builds": [
+    {
+      "id": "2026-12-08T14-12-13-320Z--artigo",
+      "page": "artigo.html",
+      "node": "node-12-1061-article-projeto-orquestracao",
+      "status": "awaiting-qa",
+      "createdAt": "2026-12-08T14:12:13.320Z",
+      "report": "builds/2026-12-08T14-12-13-320Z--artigo.md",
+      "summary": "Capa/figura reais da pasta assets-for-poc e alinhamento do título ao header."
+    },
+    {
+      "id": "2026-12-08T14-12-09-870Z--index",
+      "page": "index.html",
+      "node": "node-8-573-homepage",
+      "status": "awaiting-qa",
+      "createdAt": "2026-12-08T14:12:09.870Z",
+      "report": "builds/2026-12-08T14-12-09-870Z--index.md",
+      "summary": "Assets reais da pasta assets-for-poc e alinhamento do hero ao header."
+    },
+    {
+      "id": "2026-12-07T17-59-49-104Z--artigo",
+      "page": "artigo.html",
+      "node": "node-12-1061-article-projeto-orquestracao",
+      "status": "awaiting-qa",
+      "createdAt": "2026-12-07T17:59:49.104Z",
+      "report": "builds/2026-12-07T17-59-49-104Z--artigo.md",
+      "summary": "Template de case em PT/EN com capa, prosa e figura; retorno Push right."
+    },
+    {
+      "id": "2026-12-07T17-59-46-114Z--index",
+      "page": "index.html",
+      "node": "node-8-573-homepage",
+      "status": "awaiting-qa",
+      "createdAt": "2026-12-07T17:59:46.114Z",
+      "report": "builds/2026-12-07T17-59-46-114Z--index.md",
+      "summary": "V0 da homepage com header fixo, idioma PT/EN, cards e transições Push."
+    }
+  ]
+}

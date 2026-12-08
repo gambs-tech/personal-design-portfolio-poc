@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 42" role="img" aria-label="Bandeira dos Estados Unidos">
+  <rect width="62" height="42" rx="6" fill="#ffffff"/>
+  <path d="M0 6h62M0 14h62M0 22h62M0 30h62M0 38h62" stroke="#b23a2e" stroke-width="4"/>
+  <rect width="28" height="22" rx="4" fill="#1e5bb8"/>
+  <circle cx="7" cy="6" r="1.5" fill="#ffffff"/><circle cx="14" cy="6" r="1.5" fill="#ffffff"/><circle cx="21" cy="6" r="1.5" fill="#ffffff"/>
+  <circle cx="10" cy="12" r="1.5" fill="#ffffff"/><circle cx="17" cy="12" r="1.5" fill="#ffffff"/>
+  <circle cx="7" cy="18" r="1.5" fill="#ffffff"/><circle cx="14" cy="18" r="1.5" fill="#ffffff"/><circle cx="21" cy="18" r="1.5" fill="#ffffff"/>
+</svg>

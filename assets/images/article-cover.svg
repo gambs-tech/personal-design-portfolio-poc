@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 656 302" role="img" aria-label="Ilustração de fluxo de trabalho do Projeto de Orquestração">
+  <rect width="656" height="302" fill="#d61f2c"/>
+  <rect x="52" y="48" width="168" height="206" rx="18" fill="#ffffff"/>
+  <rect x="244" y="48" width="168" height="132" rx="18" fill="#ffffff"/>
+  <rect x="244" y="196" width="168" height="58" rx="18" fill="#ffffff"/>
+  <rect x="436" y="48" width="168" height="206" rx="18" fill="#ffffff"/>
+  <circle cx="82" cy="78" r="10" fill="#d61f2c"/>
+  <rect x="102" y="72" width="80" height="12" rx="6" fill="#e5a000"/>
+  <rect x="76" y="106" width="120" height="10" rx="5" fill="#d9d9d9"/>
+  <rect x="76" y="126" width="96" height="10" rx="5" fill="#d9d9d9"/>
+  <rect x="76" y="164" width="120" height="10" rx="5" fill="#d9d9d9"/>
+  <rect x="76" y="184" width="72" height="10" rx="5" fill="#d9d9d9"/>
+  <circle cx="274" cy="78" r="10" fill="#5b3fa8"/>
+  <rect x="294" y="72" width="72" height="12" rx="6" fill="#5b3fa8"/>
+  <rect x="268" y="106" width="120" height="10" rx="5" fill="#d9d9d9"/>
+  <rect x="268" y="126" width="84" height="10" rx="5" fill="#d9d9d9"/>
+  <circle cx="274" cy="224" r="10" fill="#1b7f4b"/>
+  <rect x="294" y="218" width="64" height="12" rx="6" fill="#1b7f4b"/>
+  <circle cx="466" cy="78" r="10" fill="#8a226f"/>
+  <rect x="486" y="72" width="88" height="12" rx="6" fill="#8a226f"/>
+  <rect x="460" y="106" width="120" height="10" rx="5" fill="#d9d9d9"/>
+  <rect x="460" y="126" width="104" height="10" rx="5" fill="#d9d9d9"/>
+  <rect x="460" y="164" width="120" height="10" rx="5" fill="#d9d9d9"/>
+  <rect x="460" y="184" width="64" height="10" rx="5" fill="#d9d9d9"/>
+</svg>

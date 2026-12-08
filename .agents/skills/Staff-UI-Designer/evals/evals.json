@@ -1,0 +1,46 @@
+{
+  "skill_name": "staff-ui-designer",
+  "evals": [
+    {
+      "id": 1,
+      "name": "landing-figma-handoff",
+      "prompt": "Especifique a landing page de um SaaS de gestão financeira para pequenas empresas. O Figma está em https://www.figma.com/design/EXAMPLE123/Landing?node-id=12-34. Entregue o que o front-end e o QA precisam para começar, com tokens e critérios de aceite.",
+      "expected_output": "Entrega em Staff-UI-Designer=deliveries/landing--EXAMPLE123/ com delivery.json, spec de 16 seções, tokens.json e tokens.css sincronizados; componentes com todos os estados; AC verificáveis; seção de acessibilidade.",
+      "files": [],
+      "assertions": [
+        { "text": "A pasta de entrega inclui o fileKey EXAMPLE123 e o nó 12:34 no manifesto" },
+        { "text": "A spec contém as 16 seções obrigatórias" },
+        { "text": "tokens.json usa as camadas primitive, semantic e component" },
+        { "text": "Existem critérios AC-### com verificação objetiva" },
+        { "text": "Nenhum lorem ipsum em CTA, título ou navegação" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "dashboard-sem-figma",
+      "prompt": "Preciso especificar um dashboard de métricas para um app web de logística, sem Figma, focado em desktop mas que funcione em mobile. O time de front usa HTML e CSS puro.",
+      "expected_output": "Entrega em Staff-UI-Designer=deliveries/sem-figma--<slug>/ com arquitetura de informação, grid responsivo, tabela/lista de dados, estados vazio/erro/loading e mapeamento semântico HTML; suposições explícitas por não haver Figma.",
+      "files": [],
+      "assertions": [
+        { "text": "Usa o agrupamento sem-figma--<slug>" },
+        { "text": "Define comportamento de tabela em 320 px" },
+        { "text": "Cobre loading, vazio e erro" },
+        { "text": "Mapeia componentes para elementos HTML nativos" },
+        { "text": "Registra suposições por ausência de Figma" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "revisao-critica-de-spec",
+      "prompt": "Revise esta spec de checkout: 'Tela com campos de cartão, botão azul de pagar e um modal de confirmação. Fonte 12px, cinza claro no fundo. O foco foi removido para ficar mais limpo. No mobile, tudo empilha.' Aponte os riscos e reescreva o que for necessário.",
+      "expected_output": "Revisão staff com problemas de contraste, foco, alvo de toque, estados ausentes, copy e critérios; correções concretas; não apenas opinião estética.",
+      "files": [],
+      "assertions": [
+        { "text": "Identifica remoção de foco como falha de acessibilidade" },
+        { "text": "Aponta contraste e tamanho de fonte como riscos" },
+        { "text": "Exige estados de loading, erro e sucesso" },
+        { "text": "Converte recomendações em critérios verificáveis" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projeto de Orquestração — Portfólio de Design</title>
+  <meta id="meta-description" name="description" content="Estudo de caso do Projeto de Orquestração: coordenação, clareza e fluxo de trabalho.">
+  <link rel="stylesheet" href="./styles/tokens.css">
+  <link rel="stylesheet" href="./styles/base.css">
+  <link rel="stylesheet" href="./styles/layout.css">
+  <link rel="stylesheet" href="./styles/components.css">
+  <link rel="stylesheet" href="./styles/pages/artigo.css">
+  <script src="./scripts/main.js" defer></script>
+</head>
+<body class="page-article" data-page="article">
+  <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
+
+  <header class="site-header" id="site-header">
+    <a class="site-header__logo" href="./index.html" data-transition="push-right" aria-label="Página inicial" data-i18n-aria="header.home">
+      <img src="./assets/icons/logo.svg" alt="" width="40" height="35">
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu" data-i18n-aria="header.menuOpen">
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Principal" data-i18n-aria="header.navLabel">
+      <ul class="site-nav__list">
+        <li><a class="nav-pill" href="mailto:contato@portfolio.example" data-i18n="nav.contact">Contatos</a></li>
+        <li><a class="nav-pill" href="./index.html" data-transition="push-right" data-i18n="nav.about">Sobre mim</a></li>
+        <li><a class="nav-pill" href="./index.html#projetos" data-transition="push-right" data-i18n="nav.projects">Projetos</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn--primary btn--sm" href="./assets/curriculo.pdf" download data-download data-i18n="header.resume">Currículo</a>
+  </header>
+
+  <div class="lang-bar">
+    <div class="lang-toggle" role="group" aria-label="Idioma do site" data-i18n-aria="lang.label">
+      <button class="lang-toggle__option" type="button" data-lang-option="pt-BR" aria-pressed="true" aria-label="Português do Brasil" data-i18n-aria="lang.pt">
+        <img src="./assets/icons/br.svg" alt="" width="31" height="31">
+        <span class="lang-toggle__code" data-i18n="lang.ptShort">PT</span>
+      </button>
+      <button class="lang-toggle__option" type="button" data-lang-option="en-US" aria-pressed="false" aria-label="English (United States)" data-i18n-aria="lang.en">
+        <img src="./assets/icons/us.svg" alt="" width="31" height="31">
+        <span class="lang-toggle__code" data-i18n="lang.enShort">EN</span>
+      </button>
+    </div>
+  </div>
+
+  <p class="sr-only" id="lang-status" role="status" aria-live="polite"></p>
+
+  <main id="main" tabindex="-1">
+    <article class="article">
+      <figure class="article__cover media-frame">
+        <img src="./assets/images/assets-for-poc/ifood-illustration.png" alt="Ilustração de personagens correndo diante da marca iFood." width="656" height="302" data-i18n-alt="article.coverAlt">
+        <span class="media-fallback" hidden data-i18n="media.error">Imagem indisponível</span>
+      </figure>
+
+      <header class="article__header">
+        <h1 class="article__title" data-i18n="article.title">Projeto de Orquestração</h1>
+        <p class="article__emphasis" data-i18n="article.emphasis">Uma plataforma para conectar times, fluxos e decisões — e transformar coordenação em clareza.</p>
+      </header>
+
+      <div class="article__prose">
+        <p data-i18n="article.intro">Orquestração nasceu de uma dor simples: times cresciam, projetos ganhavam camadas e a informação passava a viver em lugares demais. Cada área tinha sua própria visão do que estava acontecendo, e decisões importantes dependiam de reuniões para reconstruir o contexto.</p>
+
+        <h2 data-i18n="article.challengeTitle">O desafio</h2>
+        <p data-i18n="article.challenge">O objetivo era criar um lugar único para acompanhar o trabalho sem transformar a plataforma em mais uma ferramenta burocrática. O produto precisava ser claro para quem executa, útil para quem coordena e flexível o suficiente para diferentes rituais de time.</p>
+
+        <h2 data-i18n="article.approachTitle">Como abordamos</h2>
+        <p data-i18n="article.approach1">Começamos mapeando os momentos em que as pessoas precisavam de contexto: planejar a semana, acompanhar bloqueios, revisar entregas e comunicar decisões. A partir disso, desenhamos uma experiência em camadas, com uma visão geral para orientação e detalhes sob demanda.</p>
+        <p data-i18n="article.approach2">A interface prioriza sinais simples: o que está em andamento, o que precisa de atenção e quem pode destravar o próximo passo. A navegação foi reduzida ao essencial, e os estados vazios passaram a orientar a primeira ação em vez de apenas informar ausência de dados.</p>
+
+        <h2 data-i18n="article.outcomeTitle">Resultado</h2>
+        <p data-i18n="article.outcome">O resultado é uma experiência que reduz o esforço de coordenação e devolve tempo para o trabalho que importa. A plataforma organiza o fluxo sem engessar o time, e cada tela foi desenhada para responder a uma pergunta concreta.</p>
+
+        <figure class="article__figure media-frame">
+          <img src="./assets/images/assets-for-poc/russian-article.png" alt="Fotografia histórica em preto e branco de soldados hasteando uma bandeira sobre uma cidade em ruínas." width="716" height="517" loading="lazy" data-i18n-alt="article.figureAlt">
+          <span class="media-fallback" hidden data-i18n="media.error">Imagem indisponível</span>
+          <figcaption data-i18n="article.figureCaption">Visão do fluxo de trabalho na plataforma.</figcaption>
+        </figure>
+
+        <div class="article__error" hidden role="alert">
+          <p data-i18n="article.error">Não foi possível carregar o artigo.</p>
+          <button class="btn btn--primary" type="button" data-retry data-i18n="article.retry">Tentar novamente</button>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__statement">
+      <span data-i18n="footer.line1">Feito com amor para</span>
+      <span data-i18n="footer.line2">ser desenvolvido por IA</span>
+      <span aria-hidden="true">💙</span>
+    </p>
+  </footer>
+</body>
+</html>

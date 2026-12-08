@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio de Design — Projetos e processos</title>
+  <meta id="meta-description" name="description" content="Portfólio de design com projetos de produto, processos e estudos de caso.">
+  <link rel="stylesheet" href="./styles/tokens.css">
+  <link rel="stylesheet" href="./styles/base.css">
+  <link rel="stylesheet" href="./styles/layout.css">
+  <link rel="stylesheet" href="./styles/components.css">
+  <link rel="stylesheet" href="./styles/pages/home.css">
+  <script src="./scripts/main.js" defer></script>
+</head>
+<body class="page-home" data-page="home">
+  <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
+
+  <header class="site-header" id="site-header">
+    <a class="site-header__logo" href="./index.html" aria-label="Página inicial" data-i18n-aria="header.home">
+      <img src="./assets/icons/logo.svg" alt="" width="40" height="35">
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu" data-i18n-aria="header.menuOpen">
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Principal" data-i18n-aria="header.navLabel">
+      <ul class="site-nav__list">
+        <li><a class="nav-pill" href="mailto:contato@portfolio.example" data-i18n="nav.contact">Contatos</a></li>
+        <li><a class="nav-pill" href="./index.html" aria-current="page" data-i18n="nav.about">Sobre mim</a></li>
+        <li><a class="nav-pill" href="#projetos" data-i18n="nav.projects">Projetos</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn--primary btn--sm" href="./assets/curriculo.pdf" download data-download data-i18n="header.resume">Currículo</a>
+  </header>
+
+  <div class="lang-bar">
+    <div class="lang-toggle" role="group" aria-label="Idioma do site" data-i18n-aria="lang.label">
+      <button class="lang-toggle__option" type="button" data-lang-option="pt-BR" aria-pressed="true" aria-label="Português do Brasil" data-i18n-aria="lang.pt">
+        <img src="./assets/icons/br.svg" alt="" width="31" height="31">
+        <span class="lang-toggle__code" data-i18n="lang.ptShort">PT</span>
+      </button>
+      <button class="lang-toggle__option" type="button" data-lang-option="en-US" aria-pressed="false" aria-label="English (United States)" data-i18n-aria="lang.en">
+        <img src="./assets/icons/us.svg" alt="" width="31" height="31">
+        <span class="lang-toggle__code" data-i18n="lang.enShort">EN</span>
+      </button>
+    </div>
+  </div>
+
+  <p class="sr-only" id="lang-status" role="status" aria-live="polite"></p>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <h1 class="hero__title" id="hero-title">
+          <span data-i18n="home.titleLine1">Design para facilitar</span>
+          <span data-i18n="home.titleLine2">a vida das pessoas.</span>
+        </h1>
+        <p class="hero__emphasis" data-i18n="home.emphasis">Mais de dez anos pensando soluções que facilitam a vida das pessoas, geram valor para empresas e constroem produtos marcantes.</p>
+      </div>
+
+      <div class="media-frame hero__photo-frame">
+        <img class="hero__photo" src="./assets/images/assets-for-poc/profile-image-hero.png" alt="Retrato do designer com um cachorro." width="196" height="208" data-i18n-alt="home.photoAlt">
+        <span class="media-fallback" hidden data-i18n="media.error">Imagem indisponível</span>
+      </div>
+    </section>
+
+    <section class="clients" aria-label="Clientes" data-i18n-aria="home.clientsLabel">
+      <div class="clients__track" role="group" tabindex="0" aria-label="Logos de clientes" data-i18n-aria="home.clientsTrack">
+        <div class="client-logo">
+          <img src="./assets/images/assets-for-poc/5a-logo.svg" alt="QuintoAndar" width="222" height="35">
+          <span class="media-fallback" hidden data-i18n="media.error">Imagem indisponível</span>
+        </div>
+        <span class="clients__arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 7l5 5-5 5"/></svg>
+        </span>
+        <div class="client-logo client-logo--ifood">
+          <img src="./assets/images/assets-for-poc/ifood-logo.svg" alt="iFood" width="71" height="39">
+          <span class="media-fallback" hidden data-i18n="media.error">Imagem indisponível</span>
+        </div>
+        <span class="clients__arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 7l5 5-5 5"/></svg>
+        </span>
+        <div class="client-logo">
+          <img src="./assets/images/assets-for-poc/5a-logo.svg" alt="QuintoAndar" width="222" height="35">
+          <span class="media-fallback" hidden data-i18n="media.error">Imagem indisponível</span>
+        </div>
+        <span class="clients__arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 7l5 5-5 5"/></svg>
+        </span>
+        <div class="client-logo client-logo--ifood">
+          <img src="./assets/images/assets-for-poc/ifood-logo.svg" alt="iFood" width="71" height="39">
+          <span class="media-fallback" hidden data-i18n="media.error">Imagem indisponível</span>
+        </div>
+        <span class="clients__arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 7l5 5-5 5"/></svg>
+        </span>
+        <div class="client-logo">
+          <img src="./assets/images/assets-for-poc/5a-logo.svg" alt="QuintoAndar" width="222" height="35">
+          <span class="media-fallback" hidden data-i18n="media.error">Imagem indisponível</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projetos" aria-labelledby="projects-title">
+      <h2 class="sr-only" id="projects-title" data-i18n="home.projectsTitle">Projetos selecionados</h2>
+
+      <div class="projects__grid">
+        <article class="project-card">
+          <a class="project-card__link" href="./artigo.html" data-transition="push-left" aria-label="Abrir projeto: Projeto de Orquestração" data-i18n-aria="card1.aria">
+            <div class="media-frame project-card__media-frame">
+              <img class="project-card__media" src="./assets/images/assets-for-poc/dog-ifood3.jpg" alt="Ilustração de um cachorro sobre fundo amarelo." width="1376" height="768" loading="lazy" data-i18n-alt="card1.alt">
+              <span class="media-fallback" hidden data-i18n="media.error">Imagem indisponível</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title" data-i18n="card1.title">Projeto de Orquestração</h3>
+              <p class="project-card__summary" data-i18n="card1.summary">Uma plataforma para coordenar times, fluxos e entregas em um só lugar, reduzindo ruído e dando clareza sobre o que vem a seguir.</p>
+              <span class="project-card__cta" aria-hidden="true">
+                <span data-i18n="card1.cta">Saber mais</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 7l5 5-5 5"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <a class="project-card__link" href="./artigo.html" data-transition="push-left" aria-label="Abrir projeto: Projeto página de condo" data-i18n-aria="card2.aria">
+            <div class="media-frame project-card__media-frame">
+              <img class="project-card__media" src="./assets/images/assets-for-poc/dog-ifood1.jpg" alt="Ilustração de um cachorro sobre fundo vermelho." width="1376" height="768" loading="lazy" data-i18n-alt="card2.alt">
+              <span class="media-fallback" hidden data-i18n="media.error">Imagem indisponível</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title" data-i18n="card2.title">Projeto página de condo</h3>
+              <p class="project-card__summary" data-i18n="card2.summary">Uma experiência digital para moradores e administradores acompanharem o dia a dia do condomínio com simplicidade.</p>
+              <span class="project-card__cta" aria-hidden="true">
+                <span data-i18n="card2.cta">Saber mais</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 7l5 5-5 5"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <a class="project-card__link" href="./artigo.html" data-transition="push-left" aria-label="Abrir projeto: Projeto onboarding" data-i18n-aria="card3.aria">
+            <div class="media-frame project-card__media-frame">
+              <img class="project-card__media" src="./assets/images/assets-for-poc/dog-ifood2.jpg" alt="Ilustração de um cachorro sobre fundo roxo." width="1376" height="768" loading="lazy" data-i18n-alt="card3.alt">
+              <span class="media-fallback" hidden data-i18n="media.error">Imagem indisponível</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title" data-i18n="card3.title">Projeto onboarding</h3>
+              <p class="project-card__summary" data-i18n="card3.summary">Um onboarding guiado que apresenta o produto no ritmo certo e ajuda novas pessoas a chegar ao primeiro valor.</p>
+              <span class="project-card__cta" aria-hidden="true">
+                <span data-i18n="card3.cta">Saber mais</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 7l5 5-5 5"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+      </div>
+
+      <p class="projects__empty" hidden data-i18n="home.projectsEmpty">Projetos em breve. Enquanto isso, vamos conversar?</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__statement">
+      <span data-i18n="footer.line1">Feito com amor para</span>
+      <span data-i18n="footer.line2">ser desenvolvido por IA</span>
+      <span aria-hidden="true">💙</span>
+    </p>
+  </footer>
+</body>
+</html>

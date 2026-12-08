@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" role="img" aria-label="Retrato ilustrado do designer com um cachorro">
+  <rect width="400" height="420" fill="#303030"/>
+  <circle cx="200" cy="430" r="230" fill="#e5a000"/>
+  <path d="M92 420c0-92 48-150 108-150s108 58 108 150" fill="#8a226f"/>
+  <circle cx="196" cy="190" r="86" fill="#e8b98d"/>
+  <path d="M112 170c0-68 36-112 84-112s86 44 86 112c-20-34-48-52-86-52s-64 18-84 52Z" fill="#1e1e1e"/>
+  <circle cx="164" cy="196" r="24" fill="none" stroke="#1e1e1e" stroke-width="5"/>
+  <circle cx="228" cy="196" r="24" fill="none" stroke="#1e1e1e" stroke-width="5"/>
+  <path d="M188 196h16" stroke="#1e1e1e" stroke-width="5"/>
+  <path d="M178 236c14 12 30 12 44 0" fill="none" stroke="#1e1e1e" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="300" cy="286" r="54" fill="#a45a3a"/>
+  <path d="M258 248c-4-30 10-48 34-48s38 18 34 48c-10-14-22-20-34-20s-24 6-34 20Z" fill="#7d3f27"/>
+  <circle cx="282" cy="282" r="6" fill="#1e1e1e"/>
+  <circle cx="318" cy="282" r="6" fill="#1e1e1e"/>
+  <path d="M292 304c7 6 15 6 22 0" fill="none" stroke="#1e1e1e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M300 292l-8 8h16z" fill="#1e1e1e"/>
+</svg>

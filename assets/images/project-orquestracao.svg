@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Ilustração abstrata do Projeto de Orquestração">
+  <rect width="320" height="320" fill="#d9a520"/>
+  <circle cx="160" cy="160" r="96" fill="#a45a3a"/>
+  <path d="M96 118c-6-38 12-58 40-58s46 20 40 58c-12-18-26-26-40-26s-28 8-40 26Z" fill="#7d3f27"/>
+  <circle cx="128" cy="154" r="8" fill="#1e1e1e"/>
+  <circle cx="192" cy="154" r="8" fill="#1e1e1e"/>
+  <path d="M144 190c10 8 22 8 32 0" fill="none" stroke="#1e1e1e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M160 172l-9 11h18z" fill="#1e1e1e"/>
+  <path d="M64 250c32 18 64 26 96 26s64-8 96-26" fill="none" stroke="#7d3f27" stroke-width="6" stroke-linecap="round"/>
+</svg>

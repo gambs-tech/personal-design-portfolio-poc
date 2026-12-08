@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "project": "Design Portfolio Site • Dez 26",
+  "version": "0.1.0",
+  "status": "draft",
+  "createdAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "figma": {
+    "url": "https://www.figma.com/design/bpDus1NgPOkeukuEdhAKRl/Design-portfolio-site-%E2%80%A2-Dez-26?node-id=0-1",
+    "fileKey": "bpDus1NgPOkeukuEdhAKRl",
+    "nodeIds": [
+      "0:1",
+      "8:573",
+      "12:1061",
+      "17:332",
+      "17:99",
+      "17:154",
+      "17:206",
+      "20:517",
+      "17:449",
+      "17:182",
+      "19:477"
+    ]
+  },
+  "artifacts": [
+    "spec/design-spec.md",
+    "tokens/tokens.json",
+    "tokens/tokens.css",
+    "README.md",
+    "nodes/node-0-1/design-spec.md",
+    "nodes/node-8-573-homepage/design-spec.md",
+    "nodes/node-12-1061-article-projeto-orquestracao/design-spec.md"
+  ],
+  "uxRules": [
+    {
+      "id": "UX-01",
+      "source": "17:99",
+      "component": "Header",
+      "rule": "Fixo no topo; a rolagem da página passa por trás do header; centralizado e respeitando as margens laterais de padding."
+    },
+    {
+      "id": "UX-02",
+      "source": "17:154",
+      "component": "Card / Button",
+      "rule": "Card inteiro abre o artigo Projeto de Orquestração com transição Push left; clicar em qualquer área do card também navega."
+    },
+    {
+      "id": "UX-03",
+      "source": "17:206",
+      "component": "Conteúdo do artigo",
+      "rule": "Header continua fixo; conteúdo de texto com scroll vertical para leitura."
+    },
+    {
+      "id": "UX-04",
+      "source": "17:449",
+      "component": "Responsividade wide-desktop",
+      "rule": "Em >=1440x1024 o conteúdo segue centralizado, com padding do hero de 130; comportamentos interativos iguais."
+    },
+    {
+      "id": "UX-05",
+      "source": "20:517",
+      "component": "Language toggle",
+      "rule": "Alterna PT-BR/EN-US em todas as páginas; padrão PT-BR; a escolha persiste entre subpáginas."
+    },
+    {
+      "id": "UX-06",
+      "source": "17:182",
+      "component": "Navigation Pill (Sobre Mim)",
+      "rule": "Direciona para a homepage com transição Push right."
+    }
+  ],
+  "openQuestions": [
+    "Destino real de Contatos (âncora, e-mail ou formulário externo).",
+    "Existência da página Sobre mim nesta versão.",
+    "Textos finais dos 3 cards e do artigo.",
+    "Disponibilidade e nome do arquivo do currículo em PDF.",
+    "Quantidade de projetos prevista para a V0.",
+    "Logo definitivo da marca.",
+    "Requisitos de analytics/SEO."
+  ]
+}

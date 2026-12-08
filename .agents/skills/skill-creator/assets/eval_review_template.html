@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trigger eval review</title>
+<style>
+  :root { color-scheme: light dark; --bg:#0f1115; --panel:#171a21; --border:#2a2f3a; --text:#e6e8ee; --muted:#9aa3b2; --accent:#4f8cff; --good:#2ecc71; --bad:#ff6b6b; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f6f7f9; --panel:#fff; --border:#d9dee7; --text:#161a22; --muted:#5c6675; --accent:#2563eb; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; background:var(--bg); color:var(--text); }
+  header { padding:24px 28px 12px; border-bottom:1px solid var(--border); }
+  h1 { margin:0 0 6px; font-size:20px; }
+  .desc { color:var(--muted); max-width:900px; white-space:pre-wrap; }
+  main { max-width:1000px; margin:0 auto; padding:20px 24px 80px; }
+  .toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:18px 0; }
+  button { font:inherit; padding:8px 14px; border-radius:8px; border:1px solid var(--border); background:var(--panel); color:var(--text); cursor:pointer; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  button:hover { filter:brightness(1.08); }
+  .count { color:var(--muted); margin-left:auto; }
+  .item { display:flex; gap:12px; align-items:flex-start; background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:12px; margin-bottom:10px; }
+  .item textarea { flex:1; min-height:52px; resize:vertical; font:inherit; color:var(--text); background:transparent; border:0; outline:none; }
+  .item textarea:focus { outline:1px solid var(--accent); border-radius:6px; }
+  select { font:inherit; padding:6px 8px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); }
+  select.pos { border-color:var(--good); }
+  select.neg { border-color:var(--bad); }
+  .del { color:var(--bad); background:transparent; border:0; font-size:18px; padding:4px 8px; }
+  .hint { color:var(--muted); font-size:13px; }
+  footer { margin-top:28px; display:flex; gap:10px; align-items:center; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Trigger eval review</h1>
+  <div class="desc" id="desc"></div>
+  <div class="hint">Edit queries, toggle should-trigger, then export. Aim for tricky near-misses, not obviously unrelated negatives.</div>
+</header>
+<main>
+  <div class="toolbar">
+    <button id="add">+ Add query</button>
+    <button id="positive">+ Positive</button>
+    <button id="negative">+ Negative</button>
+    <span class="count" id="count"></span>
+  </div>
+  <div id="list"></div>
+  <footer>
+    <button class="primary" id="export">Export eval set</button>
+    <span class="hint" id="status"></span>
+  </footer>
+</main>
+<script>
+const NAME = __SKILL_NAME__;
+const DESCRIPTION = __SKILL_DESCRIPTION__;
+let items = __EVALS_JSON__;
+
+const $ = (id) => document.getElementById(id);
+$('title').textContent = NAME + ' — trigger queries';
+$('desc').textContent = DESCRIPTION || '(no description provided)';
+
+function render() {
+  const list = $('list');
+  list.innerHTML = '';
+  items.forEach((it, i) => {
+    const row = document.createElement('div');
+    row.className = 'item';
+    const ta = document.createElement('textarea');
+    ta.value = it.query;
+    ta.addEventListener('input', () => { it.query = ta.value; });
+    const sel = document.createElement('select');
+    [['true', 'should trigger'], ['false', 'should NOT trigger']].forEach(([v, label]) => {
+      const o = document.createElement('option');
+      o.value = v; o.textContent = label; o.selected = String(it.should_trigger) === v;
+      sel.appendChild(o);
+    });
+    sel.className = it.should_trigger ? 'pos' : 'neg';
+    sel.addEventListener('change', () => { it.should_trigger = sel.value === 'true'; sel.className = it.should_trigger ? 'pos' : 'neg'; updateCount(); });
+    const del = document.createElement('button');
+    del.className = 'del'; del.textContent = '×'; del.title = 'remove';
+    del.addEventListener('click', () => { items.splice(i, 1); render(); });
+    row.append(ta, sel, del);
+    list.appendChild(row);
+    setTimeout(() => { ta.style.height = 'auto'; ta.style.height = ta.scrollHeight + 'px'; }, 0);
+  });
+  updateCount();
+}
+
+function updateCount() {
+  const p = items.filter((x) => x.should_trigger).length;
+  $('count').textContent = items.length + ' queries · ' + p + ' positive · ' + (items.length - p) + ' negative';
+}
+
+function add(should) {
+  items.push({ query: '', should_trigger: should });
+  render();
+  const tas = document.querySelectorAll('#list textarea');
+  if (tas.length) tas[tas.length - 1].focus();
+}
+
+$('add').onclick = () => add(true);
+$('positive').onclick = () => add(true);
+$('negative').onclick = () => add(false);
+
+$('export').onclick = () => {
+  const clean = items.map((x) => ({ query: x.query.trim(), should_trigger: !!x.should_trigger })).filter((x) => x.query);
+  const blob = new Blob([JSON.stringify(clean, null, 2) + '\n'], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'eval_set.json';
+  document.body.appendChild(a); a.click(); a.remove();
+  $('status').textContent = 'Downloaded eval_set.json (' + clean.length + ' queries). Move it next to your trigger set.';
+};
+
+render();
+</script>
+</body>
+</html>

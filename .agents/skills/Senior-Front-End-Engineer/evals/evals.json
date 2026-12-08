@@ -1,0 +1,50 @@
+{
+  "skill_name": "senior-front-end-engineer",
+  "evals": [
+    {
+      "id": 1,
+      "name": "build-home-a-partir-da-entrega",
+      "prompt": "Implemente a home a partir da entrega em Staff-UI-Designer=deliveries/landing--EXAMPLE123/. Gere index.html, styles/ e scripts/ na raiz, com HTML semântico, CSS puro consumindo os tokens e JS nativo. Não use Figma.",
+      "expected_output": "index.html funcional em file://, styles/tokens.css idêntico à entrega, CSS modular sem valores hardcoded, JS clássico com defer, handoff com arquivos e acionamento do DesignQA&Audit-Reviewer.",
+      "files": [],
+      "assertions": [
+        { "text": "Não há nenhuma menção a chamada do MCP do Figma ou leitura de figma.com" },
+        { "text": "styles/tokens.css é cópia fiel da entrega" },
+        { "text": "Nenhum valor de cor, fonte ou espaçamento hardcoded fora de tokens.css" },
+        { "text": "HTML tem lang pt-BR, um h1, main, skip link e alt nas imagens" },
+        { "text": "Caminhos são relativos com ./ e o site abre por file://" },
+        { "text": "O relatório de handoff foi arquivado em Senior-Front-End-Engineer=deliveries/<pasta>/" },
+        { "text": "Handoff instrui explicitamente acionar DesignQA&Audit-Reviewer antes do teste final" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "ajuste-artigo-preservando-resto",
+      "prompt": "A spec do nó artigo-mobile mudou o CTA e o estado vazio do artigo. Ajuste artigo.html e os estilos relacionados sem alterar a home.",
+      "expected_output": "Diff mínimo em artigo.html e CSS da página, sem tocar em index.html; tokens re-sincronizados se a entrega mudou; handoff separando criado/altered e apontando o QA.",
+      "files": [],
+      "assertions": [
+        { "text": "index.html não é reescrito nem alterado sem necessidade" },
+        { "text": "As mudanças ficam restritas à página de artigo e componentes compartilhados impactados" },
+        { "text": "O CTA e o estado vazio refletem a spec do nó" },
+        { "text": "Handoff diferencia arquivos criados e alterados" },
+        { "text": "O novo handoff foi arquivado no histórico do Senior sem sobrescrever o anterior" },
+        { "text": "Handoff aciona DesignQA&Audit-Reviewer antes do teste final" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "corrigir-build-com-hardcoded",
+      "prompt": "O site está com cores #fff e #2563eb espalhadas no CSS e o menu não funciona por teclado. Corrija mantendo a identidade visual dos tokens.",
+      "expected_output": "Cores substituídas por var(--token), foco visível e operação por teclado no menu, auditoria passando; nenhum token novo inventado.",
+      "files": [],
+      "assertions": [
+        { "text": "Nenhum hex permanece fora de styles/tokens.css" },
+        { "text": "Menu abre/fecha por teclado e declara aria-expanded" },
+        { "text": "Foco visível implementado com token" },
+        { "text": "audit_build.mjs passa sem falhas" },
+        { "text": "Handoff registra a correção e aciona o QA" }
+      ]
+    }
+  ]
+}
